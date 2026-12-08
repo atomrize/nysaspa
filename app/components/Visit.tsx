@@ -27,7 +27,7 @@ export default function Visit() {
     const lines = [
       `Hi Nysa, I'd like to book a session.`,
       `Name: ${form.name}`,
-      `Ritual: ${form.ritual}${addOns.includes(form.ritual) ? "" : ` (${form.dur} min)`}`,
+      `Service: ${form.ritual}${addOns.includes(form.ritual) ? "" : ` (${form.dur} min)`}`,
       form.date && `Date: ${form.date}`,
       form.time && `Time: ${form.time}`,
     ].filter(Boolean);
@@ -58,7 +58,7 @@ export default function Visit() {
             </label>
             <div className="grid gap-7 sm:grid-cols-[1fr_auto]">
               <label className="block">
-                <span className="sr-only">Ritual</span>
+                <span className="sr-only">Service</span>
                 <select value={form.ritual} onChange={set("ritual")} className={`${field} [&>option]:bg-plum-900`}>
                   {rituals.map((r) => <option key={r.name}>{r.name}</option>)}
                   {addOns.map((a) => <option key={a}>{a}</option>)}

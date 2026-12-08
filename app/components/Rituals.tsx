@@ -119,7 +119,7 @@ export default function Rituals() {
   const signature = rituals[rituals.length - 1];
 
   return (
-    <section id="rituals" className="relative overflow-hidden bg-plum-900 py-28 text-cream md:py-40">
+    <section id="services" className="relative overflow-hidden bg-plum-900 py-28 text-cream md:py-40">
       <div className="absolute inset-0 bg-[radial-gradient(50%_40%_at_100%_0%,rgba(138,42,106,0.45),transparent),radial-gradient(40%_40%_at_0%_100%,rgba(201,161,74,0.12),transparent)]" />
 
       <div className="relative mx-auto max-w-7xl px-5 md:px-10">
@@ -129,7 +129,7 @@ export default function Rituals() {
               <span className="h-px w-10 bg-gold/60" /> Massage services
             </p>
             <h2 className="reveal font-display text-[clamp(3rem,7vw,6rem)] leading-[0.95]">
-              Choose your <span className="font-script text-[1.15em] foil">ritual</span>
+              Our <span className="font-script text-[1.15em] foil">services</span>
             </h2>
             <p className="reveal mt-5 max-w-md font-sans leading-relaxed text-cream/60">
               Seven massages, each in a private room. Pick a length and the prices update.

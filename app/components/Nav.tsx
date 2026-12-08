@@ -6,7 +6,7 @@ import { contact } from "@/lib/content";
 
 const links = [
   { href: "#philosophy", label: "Philosophy" },
-  { href: "#rituals", label: "Rituals" },
+  { href: "#services", label: "Services" },
   { href: "#space", label: "The Space" },
   { href: "#offer", label: "Packages" },
   { href: "#visit", label: "Visit" },

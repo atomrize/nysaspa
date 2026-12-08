@@ -14,7 +14,7 @@ export default function Footer() {
         </div>
         <nav className="grid grid-cols-2 gap-x-12 gap-y-3 font-sans text-[12px] uppercase tracking-[0.25em]">
           <a href="#philosophy" className="hover:text-gold-light">Philosophy</a>
-          <a href="#rituals" className="hover:text-gold-light">Rituals</a>
+          <a href="#services" className="hover:text-gold-light">Services</a>
           <a href="#space" className="hover:text-gold-light">The Space</a>
           <a href="#offer" className="hover:text-gold-light">Packages</a>
           <a href="#visit" className="hover:text-gold-light">Visit</a>

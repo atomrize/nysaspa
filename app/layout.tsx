@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     "Oil, aroma, deep tissue and four-hands massages at Nysa Beauty and Wellness Spa, PJR Enclave Road, Chanda Nagar, Hyderabad. Open 10 AM – 8 PM. Call 9573092612.",
   openGraph: {
     title: "Nysa Beauty and Wellness Spa",
-    description: "Relax · Rejuvenate · Reconnect. Massage rituals in Chanda Nagar, Hyderabad.",
+    description: "Relax · Rejuvenate · Reconnect. Massage services in Chanda Nagar, Hyderabad.",
     type: "website",
     locale: "en_IN",
   },

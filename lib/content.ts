@@ -27,7 +27,7 @@ export const rituals: Ritual[] = [
   { name: "Hot Oil Massage", tag: "Warming", note: "Heated oil poured and worked deep into tired muscle.", price30: 1700, price60: 2200, image: "ritualHotOil" },
   { name: "Deep Tissue Massage", tag: "Deep relief", note: "Firm, focused work for knots and long desk days.", price30: 2000, price60: 2500, image: "ritualDeep" },
   { name: "Aroma Massage", tag: "Aromatherapy", note: "Essential-oil blends chosen for your mood that day.", price30: 2000, price60: 2700, image: "ritualAroma" },
-  { name: "Signature Four-Hands", tag: "Signature", note: "Two therapists, one rhythm. Our most indulgent ritual.", price30: 2500, price60: 3000, image: "ritualFourHands" },
+  { name: "Signature Four-Hands", tag: "Signature", note: "Two therapists, one rhythm. Our most indulgent massage.", price30: 2500, price60: 3000, image: "ritualFourHands" },
 ];
 
 export const addOns = ["Foot Massage", "Head Massage", "Back & Shoulder Massage"];

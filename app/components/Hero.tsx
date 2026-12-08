@@ -64,11 +64,11 @@ export default function Hero() {
           </p>
           <div className="reveal mt-10 flex flex-wrap items-center gap-4" style={{ ["--d" as string]: "3100ms" }}>
             <a href="#visit" data-magnetic className="group relative overflow-hidden rounded-full bg-gold px-8 py-4 font-sans text-[12px] uppercase tracking-[0.28em] text-plum-950">
-              <span className="relative z-10">Reserve a ritual</span>
+              <span className="relative z-10">Book a service</span>
               <span className="absolute inset-0 -translate-x-full bg-gold-light transition-transform duration-700 ease-silk group-hover:translate-x-0" />
             </a>
-            <a href="#rituals" className="group flex items-center gap-3 font-sans text-[12px] uppercase tracking-[0.28em] text-cream/80 hover:text-cream">
-              See the menu
+            <a href="#services" className="group flex items-center gap-3 font-sans text-[12px] uppercase tracking-[0.28em] text-cream/80 hover:text-cream">
+              View services
               <span className="inline-block h-px w-8 bg-gold transition-all duration-500 group-hover:w-14" />
             </a>
           </div>
